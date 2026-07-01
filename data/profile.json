@@ -1,0 +1,33 @@
+{
+    "name": "Cello Flaurecita Gadis Bermana - Electronics Engineering",
+    "description": "Diploma III graduate in Electronics Engineering from Semarang State Polytechnic with strong interests in industrial automation, instrumentation, and Internet of Things (IoT). Experienced as a Teaching Assistant in Instrumentation, involved in control system and IoT-based academic projects, and completed an industrial internship in Instrument and Control. Skilled in technical problem-solving, teamwork, leadership, and adapting to professional engineering environments.",
+    "profileImage": "images/profile2.jpeg",
+    "email": "cflaurecita@gmail.com",
+    "phone": "+62 (895) 086-27193",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/cello-flaurecita-2332b13b2?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/celloflaurecita"
+        },
+        {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/celloyay?igsh=anYycXJ4NmNhc3l3"
+        }
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/Curriculum Vitae.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+   "skills": [
+    {"name":"Instrumentation & Control","icon":"fas fa-gauge-high","level":90},
+    {"name":"PLC Programming","icon":"fas fa-network-wired","level":90},
+    {"name":"IoT Development","icon":"fas fa-wifi","level":90},
+    {"name":"Microcontroller Programming","icon":"fas fa-microchip","level":88},
+    {"name":"Web Programming","icon":"fab fa-js","level":80}
+	]
+}

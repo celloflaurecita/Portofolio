@@ -1,0 +1,24 @@
+[
+    
+  {
+    "title": "WWTP Tank Level Monitoring System with IoT Integration Based on Siemens S7-1200 PLC",
+    "year": "2026",
+    "fund": "Rp21,664,500",
+    "partner": "PT Krakatau Chandra Energi",
+    "role": "Automation & IoT Developer",
+    "description": "Designed and implemented a real-time tank level monitoring system for a Waste Water Treatment Plant (WWTP) using Siemens S7-1200 PLC, ultrasonic sensors, RS-485 communication, and Node-RED. The system enables continuous monitoring, data acquisition, and remote access through IoT technology.",
+    "image": "images/project11.jpeg",
+    "link": "#"
+  },
+  {
+    "title": "IoT-Based Automatic Fog and Drip Irrigation System for Potato Seed Cultivation",
+    "year": "2024",
+    "fund": "Institutional Funding",
+    "partner": "Potatos Tunas Muda Farmer Group",
+    "role": "Project Team Member",
+    "description": "Developed an IoT-based automatic fog and drip irrigation system for potato seed cultivation in a screen house. The system integrates environmental sensors and mobile applications for real-time monitoring and irrigation control, improving water efficiency and crop productivity.",
+    "image": "images/project9.jpg",
+    "link": "https://drive.google.com/file/d/1ltRywEceKkUp_zlZ0woQDSD4KB5tCirA/view?usp=sharing"
+  }
+
+]
